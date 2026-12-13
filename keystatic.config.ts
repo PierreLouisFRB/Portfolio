@@ -61,8 +61,6 @@ export default config({
         photo: fields.image({ label: 'Photo', directory: 'public/uploads/photos', publicPath: '/uploads/photos/' }),
         etudes: fields.text({ label: 'Études', multiline: true }),
         localisation: fields.text({ label: 'Localisation', multiline: true }),
-        interets: fields.text({ label: 'Intérêts', multiline: true }),
-        hobbies: fields.text({ label: 'Hobbies', multiline: true }),
         cv: fields.file({ label: 'CV (PDF)', directory: 'public/uploads/cv', publicPath: '/uploads/cv/' }),
         email: fields.text({ label: 'E-mail de contact' }),
       },
