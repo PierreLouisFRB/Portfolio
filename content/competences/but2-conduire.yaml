@@ -1,0 +1,44 @@
+titre: Conduire
+sousTitre: ''
+annee: but2
+code: C5
+icone: layout
+description: Appliquer une démarche de suivi de projet en fonction des besoins métiers des clients et des utilisateurs.
+presentation: ''
+acs:
+- code: AC25-01
+  titre: Identifier les processus présents dans une organisation en vue d'améliorer les systèmes d'information
+  description: Analyser les processus d'une organisation pour améliorer son SI.
+  blocs:
+  - discriminant: texte
+    value:
+      titre: ''
+      texte: Dans le cadre de la SAÉ 3.A.01 (gestion des expérimentations), nous avons analysé le fonctionnement des laboratoires de recherche de Le Mans Université (expérimentations, ressources, participants, plannings, rétributions) et constaté que les outils étaient hétérogènes et peu intégrés, ce qui limitait la centralisation de l'information et la traçabilité. L'application vise à centraliser ces processus.
+      miseEnAvant: true
+- code: AC25-02
+  titre: Formaliser les besoins du client et de l'utilisateur
+  description: Rédiger un cahier des charges et des spécifications.
+  blocs:
+  - discriminant: texte
+    value:
+      titre: ''
+      texte: 'Dans le cadre de la SAÉ 3.A.01 (gestion des expérimentations), nous avons rédigé le dossier d''analyse (livrable 1) : acteurs et utilisateurs, besoins fonctionnels et non fonctionnels, contraintes, critères d''acceptabilité, scénarios d''utilisation, maquettes, graphes de navigation par rôle, diagrammes de classes métier et glossaire.'
+      miseEnAvant: true
+- code: AC25-03
+  titre: Identifier les critères de faisabilité d'un projet informatique
+  description: Évaluer coûts, risques et contraintes d'un projet.
+  blocs:
+  - discriminant: texte
+    value:
+      titre: ''
+      texte: Dans le cadre de la SAÉ 3.A.01 (gestion des expérimentations), notre dossier d'analyse comporte une partie sur les contraintes, une estimation des coûts et une analyse des risques du projet.
+      miseEnAvant: true
+- code: AC25-04
+  titre: Définir et mettre en œuvre une démarche de suivi de projet
+  description: Planifier le projet, répartir les tâches et suivre l'avancement.
+  blocs:
+  - discriminant: texte
+    value:
+      titre: ''
+      texte: Dans le cadre de la SAÉ 3.A.01 (gestion des expérimentations), nous avons découpé le projet en livrables successifs (analyse, conception de la base de données, codage, tests et documentation) avec un planning par semaine, un tableau de suivi de groupe, et un document d'implication qui répartit le travail de façon équilibrée entre les trois membres de l'équipe.
+      miseEnAvant: true

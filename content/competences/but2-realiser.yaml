@@ -1,0 +1,44 @@
+titre: Réaliser
+sousTitre: le développement d'une application
+annee: but2
+code: C1
+icone: code
+description: Partir des exigences et aller jusqu'à une application complète.
+presentation: ''
+acs:
+- code: AC21-01
+  titre: Élaborer et implémenter les spécifications fonctionnelles et non fonctionnelles à partir des exigences
+  description: Traduire les exigences du client en spécifications puis les implémenter.
+  blocs:
+  - discriminant: texte
+    value:
+      titre: ''
+      texte: 'Dans le cadre de la SAÉ 3.A.01 (gestion des expérimentations), nous avons rédigé avec mon groupe un cahier des charges de 69 pages à partir du besoin exprimé : acteurs, besoins fonctionnels et non fonctionnels, contraintes, critères d''acceptabilité, scénarios d''utilisation par acteur et douze fonctionnalités générales (de l''authentification à la conformité RGPD). Nous avons ensuite implémenté ces spécifications dans une application web PHP en architecture MVC (modèles, contrôleurs, vues) couvrant six rôles : participant, enseignant-chercheur, gestionnaire, responsable d''équipe, directeur de laboratoire et administrateur.'
+      miseEnAvant: true
+- code: AC21-02
+  titre: Appliquer des principes d'accessibilité et d'ergonomie
+  description: Concevoir des interfaces accessibles (RGAA, WCAG) et ergonomiques.
+  blocs:
+  - discriminant: texte
+    value:
+      titre: ''
+      texte: 'Dans le cadre de la SAÉ 3.A.01 (gestion des expérimentations), nous avons défini des principes ergonomiques et une charte graphique avec contrastes dès les maquettes, puis proposé un thème clair et un thème sombre. Nous avons ensuite testé l''accessibilité selon le référentiel RGAA 4.1 (WCAG 2.1 niveau AA) : validation W3C du HTML, vérification du responsive à 360, 768 et 1280 px avec Playwright, contrôle des contrastes avec WebAIM, tests au clavier et au zoom, et essais avec des lecteurs d''écran.'
+      miseEnAvant: true
+- code: AC21-03
+  titre: Adopter de bonnes pratiques de conception et de programmation
+  description: Structurer, documenter et maintenir un code de qualité.
+  blocs:
+  - discriminant: texte
+    value:
+      titre: ''
+      texte: 'Dans le cadre de la SAÉ 3.A.01 (gestion des expérimentations), nous avons organisé le code selon le patron MVC : un point d''entrée unique (index.php), un contrôleur par page, des modèles regroupant l''accès à la base par thème et des vues avec une mise en page commune (haut et bas de page). Nous avons séparé la configuration de la base dans un fichier dédié, documenté l''installation dans un fichier LisezMoi et suivi l''avancement du travail dans un tableau de suivi hebdomadaire.'
+      miseEnAvant: true
+- code: AC21-04
+  titre: Vérifier et valider la qualité de l'application par les tests
+  description: Planifier, exécuter et analyser des tests fonctionnels, de sécurité et d'accessibilité.
+  blocs:
+  - discriminant: texte
+    value:
+      titre: ''
+      texte: Dans le cadre de la SAÉ 3.A.01 (gestion des expérimentations), nous avons validé l'application avec un jeu d'essai (comptes de test pour chaque rôle, expérimentations, créneaux, inscriptions), un tableau de jeux d'essai avec résultats attendus, une grille d'évaluation de l'application par fonctionnalité et rôle, ainsi que des campagnes de tests de sécurité et d'accessibilité.
+      miseEnAvant: true
