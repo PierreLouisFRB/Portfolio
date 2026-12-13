@@ -1,0 +1,54 @@
+titre: Collaborer
+sousTitre: ''
+annee: but2
+code: C6
+icone: users
+description: Situer son rôle et ses missions au sein d'une équipe informatique.
+presentation: ''
+acs:
+- code: AC26-01
+  titre: Comprendre la diversité, la structure et la dimension de l'informatique dans une organisation (ESN, DSI, …)
+  description: Situer les métiers et structures d'une organisation informatique.
+  blocs: []
+- code: AC26-02
+  titre: Appliquer une démarche pour intégrer une équipe informatique au sein d'une organisation
+  description: Intégrer une équipe en suivant une démarche adaptée.
+  blocs: []
+- code: AC26-03
+  titre: Mobiliser les compétences interpersonnelles pour intégrer une équipe informatique
+  description: Communiquer et coopérer au sein d'une équipe.
+  blocs:
+  - discriminant: texte
+    value:
+      titre: ''
+      texte: Dans le cadre de la SAÉ 3.A.01 (gestion des expérimentations), j'ai travaillé en trinôme avec Ensar Pala et Célian Gloro pendant plusieurs mois. Nous nous sommes répartis les phases (analyse, conception de la base, codage) de façon équilibrée et avons documenté notre contribution respective dans un document d'implication.
+      miseEnAvant: true
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-collaborer/acs/2/blocs/1/value/image.png
+      legende: 'Implication dans le projet : répartition du travail entre les trois membres'
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-collaborer/acs/2/blocs/2/value/image.png
+      legende: 'Diaporama : répartition du travail'
+- code: AC26-04
+  titre: Rendre compte de son activité professionnelle
+  description: Présenter et documenter son travail.
+  blocs:
+  - discriminant: texte
+    value:
+      titre: ''
+      texte: 'Dans le cadre de la SAÉ 3.A.01 (gestion des expérimentations), nous avons rendu compte de notre travail à chaque étape : livrables écrits, manuel utilisateur illustré, documentation d''installation et diaporama de présentation pour le rendu final.'
+      miseEnAvant: true
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-collaborer/acs/3/blocs/1/value/image.png
+      legende: Diaporama de présentation du rendu final
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-collaborer/acs/3/blocs/2/value/image.png
+      legende: 'Manuel utilisateur illustré : tableau de bord du participant'
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-collaborer/acs/3/blocs/3/value/image.png
+      legende: 'Diaporama : l''application en ligne'

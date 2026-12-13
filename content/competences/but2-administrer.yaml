@@ -1,0 +1,59 @@
+titre: Administrer
+sousTitre: ''
+annee: but2
+code: C3
+icone: server
+description: Déployer des services dans une architecture réseau.
+presentation: ''
+acs:
+- code: AC23-01
+  titre: Concevoir et développer des applications communicantes
+  description: Développer des applications qui échangent via le réseau (client/serveur, web).
+  blocs:
+  - discriminant: texte
+    value:
+      titre: ''
+      texte: 'Dans le cadre de la SAÉ 3.A.01 (gestion des expérimentations), nous avons développé une application web client/serveur : navigateur, serveur Apache avec PHP et base de données MariaDB, avec une messagerie interne et des notifications entre les utilisateurs (envoi de messages, diffusion d''informations liées aux expérimentations).'
+      miseEnAvant: true
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-administrer/acs/0/blocs/1/value/image.png
+      legende: 'Cahier des charges : architecture générale client/serveur'
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-administrer/acs/0/blocs/2/value/image.png
+      legende: 'Application : messagerie interne de l''enseignant-chercheur'
+- code: AC23-02
+  titre: Utiliser des serveurs et des services réseaux virtualisés
+  description: Configurer et exploiter des serveurs sur des machines virtuelles.
+  blocs:
+  - discriminant: texte
+    value:
+      titre: ''
+      texte: Dans le cadre de la SAÉ 3.A.01 (gestion des expérimentations), l'application a été déployée sur une machine virtuelle Linux fournie par l'université. Nous nous sommes connectés en SSH/SFTP, avons installé les fichiers dans le dossier web d'Apache, activé la prise en compte des fichiers .htaccess (AllowOverride), redémarré le service, et importé la base de données par script en ligne de commande ou via phpMyAdmin.
+      miseEnAvant: true
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-administrer/acs/1/blocs/1/value/image.png
+      legende: 'Diaporama : difficultés rencontrées lors du déploiement sur la VM'
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-administrer/acs/1/blocs/2/value/image.png
+      legende: 'Diaporama : application déployée sur la VM de l''IUT'
+- code: AC23-03
+  titre: Sécuriser les services et données d'un système
+  description: Protéger les services, les accès et les données hébergés.
+  blocs:
+  - discriminant: texte
+    value:
+      titre: ''
+      texte: 'Dans le cadre de la SAÉ 3.A.01 (gestion des expérimentations), nous avons sécurisé le déploiement : fichier de configuration de la base interdit d''accès depuis le web, droits d''écriture sur ce fichier attribués uniquement au service Apache, et contrôle des accès par rôle côté serveur, vérifié par nos tests de sécurité.'
+      miseEnAvant: true
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-administrer/acs/2/blocs/1/value/image.png
+      legende: Contrôle d'accès par rôle dans index.php et dossiers protégés par .htaccess
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-administrer/acs/2/blocs/2/value/image.png
+      legende: 'Tests de sécurité : contrôle des accès et des rôles'
