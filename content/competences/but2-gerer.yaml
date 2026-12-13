@@ -15,6 +15,22 @@ acs:
       titre: ''
       texte: Dans le cadre de la SAÉ 3.A.01 (gestion des expérimentations), nous avons conçu la base de données du projet en partant d'un modèle conceptuel de données (MCD), d'un modèle logique (MLD) et d'un graphe des dépendances fonctionnelles pour normaliser le schéma, puis nous l'avons implémentée en SQL. Nous avons ensuite étendu cette base pour l'application (paramètres, libellés français/anglais, journal, critères, consentements, attributions de rétributions).
       miseEnAvant: true
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-gerer/acs/0/blocs/1/value/image.png
+      legende: Modèle conceptuel de données (MCD)
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-gerer/acs/0/blocs/2/value/image.png
+      legende: Modèle logique de données (MLD)
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-gerer/acs/0/blocs/3/value/image.png
+      legende: Graphe des dépendances fonctionnelles
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-gerer/acs/0/blocs/4/value/image.png
+      legende: 'Diaporama : la base de données (tables, vues, procédures, déclencheurs)'
 - code: AC24-02
   titre: Assurer la confidentialité des données (intégrité et sécurité)
   description: Garantir l'intégrité, la confidentialité et la traçabilité des données.
@@ -24,6 +40,14 @@ acs:
       titre: ''
       texte: 'Dans le cadre de la SAÉ 3.A.01 (gestion des expérimentations), nous avons tenu compte de la confidentialité des données de participants : module de conformité RGPD et gestion des consentements, journal d''audit des actions, périmètre de visibilité par rôle (les superviseurs ne voient que leur laboratoire ou leur équipe, via une vue SQL) et contrôle des accès côté application.'
       miseEnAvant: true
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-gerer/acs/1/blocs/1/value/image.png
+      legende: 'Application : registre des consentements RGPD'
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-gerer/acs/1/blocs/2/value/image.png
+      legende: 'Application : journal d''activité de l''administrateur'
 - code: AC24-03
   titre: Organiser la restitution de données à travers la programmation et la visualisation
   description: Programmer des restitutions de données (tableaux, statistiques, rapports).
@@ -33,6 +57,18 @@ acs:
       titre: ''
       texte: Dans le cadre de la SAÉ 3.A.01 (gestion des expérimentations), nous avons réalisé des pages de statistiques et de rapports par rôle (nombre d'inscriptions, taux de participation, profils des participants) alimentées par des requêtes SQL, ainsi que l'historique et le planning des expérimentations.
       miseEnAvant: true
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-gerer/acs/2/blocs/1/value/image.png
+      legende: 'Application : statistiques de l''enseignant-chercheur'
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-gerer/acs/2/blocs/2/value/image.png
+      legende: 'Application : statistiques de l''équipe'
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-gerer/acs/2/blocs/3/value/image.png
+      legende: 'Application : rapport d''activité'
 - code: AC24-04
   titre: Manipuler des données hétérogènes
   description: Traiter des données de formats et sources variés.

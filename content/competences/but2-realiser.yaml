@@ -15,6 +15,22 @@ acs:
       titre: ''
       texte: 'Dans le cadre de la SAÉ 3.A.01 (gestion des expérimentations), nous avons rédigé avec mon groupe un cahier des charges de 69 pages à partir du besoin exprimé : acteurs, besoins fonctionnels et non fonctionnels, contraintes, critères d''acceptabilité, scénarios d''utilisation par acteur et douze fonctionnalités générales (de l''authentification à la conformité RGPD). Nous avons ensuite implémenté ces spécifications dans une application web PHP en architecture MVC (modèles, contrôleurs, vues) couvrant six rôles : participant, enseignant-chercheur, gestionnaire, responsable d''équipe, directeur de laboratoire et administrateur.'
       miseEnAvant: true
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-realiser/acs/0/blocs/1/value/image.png
+      legende: 'Cahier des charges : acteurs et utilisateurs'
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-realiser/acs/0/blocs/2/value/image.png
+      legende: 'Cahier des charges : spécification d''une fonctionnalité (FG00) avec son diagramme de cas d''utilisation'
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-realiser/acs/0/blocs/3/value/image.png
+      legende: 'Diaporama : les fonctionnalités implémentées pour le participant et l''enseignant-chercheur'
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-realiser/acs/0/blocs/4/value/image.png
+      legende: 'Application : assistant de création d''une expérimentation en six étapes'
 - code: AC21-02
   titre: Appliquer des principes d'accessibilité et d'ergonomie
   description: Concevoir des interfaces accessibles (RGAA, WCAG) et ergonomiques.
@@ -24,6 +40,22 @@ acs:
       titre: ''
       texte: 'Dans le cadre de la SAÉ 3.A.01 (gestion des expérimentations), nous avons défini des principes ergonomiques et une charte graphique avec contrastes dès les maquettes, puis proposé un thème clair et un thème sombre. Nous avons ensuite testé l''accessibilité selon le référentiel RGAA 4.1 (WCAG 2.1 niveau AA) : validation W3C du HTML, vérification du responsive à 360, 768 et 1280 px avec Playwright, contrôle des contrastes avec WebAIM, tests au clavier et au zoom, et essais avec des lecteurs d''écran.'
       miseEnAvant: true
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-realiser/acs/1/blocs/1/value/image.png
+      legende: 'Cahier des charges : principes ergonomiques (critères de Bastien et Scapin)'
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-realiser/acs/1/blocs/2/value/image.png
+      legende: 'Cahier des charges : charte graphique et contrastes, thème clair et sombre'
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-realiser/acs/1/blocs/3/value/image.png
+      legende: 'Tests d''accessibilité : vérification du responsive en 360 et 768 px'
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-realiser/acs/1/blocs/4/value/image.png
+      legende: 'Diaporama : résultats d''accessibilité (RGAA 4.1)'
 - code: AC21-03
   titre: Adopter de bonnes pratiques de conception et de programmation
   description: Structurer, documenter et maintenir un code de qualité.
@@ -33,6 +65,14 @@ acs:
       titre: ''
       texte: 'Dans le cadre de la SAÉ 3.A.01 (gestion des expérimentations), nous avons organisé le code selon le patron MVC : un point d''entrée unique (index.php), un contrôleur par page, des modèles regroupant l''accès à la base par thème et des vues avec une mise en page commune (haut et bas de page). Nous avons séparé la configuration de la base dans un fichier dédié, documenté l''installation dans un fichier LisezMoi et suivi l''avancement du travail dans un tableau de suivi hebdomadaire.'
       miseEnAvant: true
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-realiser/acs/2/blocs/1/value/image.png
+      legende: Organisation du code en MVC avec un point d'entrée unique (index.php)
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-realiser/acs/2/blocs/2/value/image.png
+      legende: 'Cahier des charges : couches de l''architecture et technologies'
 - code: AC21-04
   titre: Vérifier et valider la qualité de l'application par les tests
   description: Planifier, exécuter et analyser des tests fonctionnels, de sécurité et d'accessibilité.
@@ -42,3 +82,15 @@ acs:
       titre: ''
       texte: Dans le cadre de la SAÉ 3.A.01 (gestion des expérimentations), nous avons validé l'application avec un jeu d'essai (comptes de test pour chaque rôle, expérimentations, créneaux, inscriptions), un tableau de jeux d'essai avec résultats attendus, une grille d'évaluation de l'application par fonctionnalité et rôle, ainsi que des campagnes de tests de sécurité et d'accessibilité.
       miseEnAvant: true
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-realiser/acs/3/blocs/1/value/image.png
+      legende: 'Jeux d''essai : cas fonctionnels avec résultat attendu et obtenu'
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-realiser/acs/3/blocs/2/value/image.png
+      legende: Grille d'évaluation de l'application par fonctionnalité et rôle
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-realiser/acs/3/blocs/3/value/image.png
+      legende: 'Diaporama : bilan des jeux d''essai et des tests de sécurité'

@@ -23,6 +23,22 @@ acs:
       titre: ''
       texte: 'Dans le cadre de la SAÉ 3.A.01 (gestion des expérimentations), nous avons sécurisé l''application et vérifié cette sécurité par des tests : authentification et mots de passe, contrôle des accès selon les rôles, failles logiques, jeton anti-CSRF sur les formulaires, protection contre les injections SQL et le XSS, gestion des sessions et cookies, protection des fichiers du serveur (dont la configuration, interdite d''accès depuis le web). Les tests sont des scripts Python (requests et Playwright) qui jouent le rôle d''un utilisateur ou d''un attaquant, avec un résultat attendu décrit à l''avance. Nous avons ensuite relié nos mesures au Top 10 de l''OWASP et listé les limites et améliorations possibles.'
       miseEnAvant: true
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-optimiser/acs/2/blocs/1/value/image.png
+      legende: 'Tests de sécurité : mesures mises en place selon le risque'
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-optimiser/acs/2/blocs/2/value/image.png
+      legende: 'Tests de sécurité : jeton anti-CSRF, injections SQL et XSS'
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-optimiser/acs/2/blocs/3/value/image.png
+      legende: 'Tests de sécurité : correspondance avec l''OWASP Top 10'
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-optimiser/acs/2/blocs/4/value/image.png
+      legende: 'Diaporama : aspects techniques de la sécurité'
 - code: AC22-04
   titre: Évaluer l'impact environnemental et sociétal des solutions proposées
   description: Mesurer et discuter l'impact écologique et social d'une solution numérique.

@@ -15,6 +15,14 @@ acs:
       titre: ''
       texte: Dans le cadre de la SAÉ 3.A.01 (gestion des expérimentations), nous avons analysé le fonctionnement des laboratoires de recherche de Le Mans Université (expérimentations, ressources, participants, plannings, rétributions) et constaté que les outils étaient hétérogènes et peu intégrés, ce qui limitait la centralisation de l'information et la traçabilité. L'application vise à centraliser ces processus.
       miseEnAvant: true
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-conduire/acs/0/blocs/1/value/image.png
+      legende: 'Cahier des charges : contexte du projet'
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-conduire/acs/0/blocs/2/value/image.png
+      legende: 'Diaporama : le projet, ses objectifs et ses usages'
 - code: AC25-02
   titre: Formaliser les besoins du client et de l'utilisateur
   description: Rédiger un cahier des charges et des spécifications.
@@ -24,6 +32,18 @@ acs:
       titre: ''
       texte: 'Dans le cadre de la SAÉ 3.A.01 (gestion des expérimentations), nous avons rédigé le dossier d''analyse (livrable 1) : acteurs et utilisateurs, besoins fonctionnels et non fonctionnels, contraintes, critères d''acceptabilité, scénarios d''utilisation, maquettes, graphes de navigation par rôle, diagrammes de classes métier et glossaire.'
       miseEnAvant: true
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-conduire/acs/1/blocs/1/value/image.png
+      legende: 'Cahier des charges : contraintes'
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-conduire/acs/1/blocs/2/value/image.png
+      legende: 'Cahier des charges : graphe de navigation de l''enseignant-chercheur'
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-conduire/acs/1/blocs/3/value/image.png
+      legende: 'Cahier des charges : diagramme des classes métier'
 - code: AC25-03
   titre: Identifier les critères de faisabilité d'un projet informatique
   description: Évaluer coûts, risques et contraintes d'un projet.
@@ -33,6 +53,14 @@ acs:
       titre: ''
       texte: Dans le cadre de la SAÉ 3.A.01 (gestion des expérimentations), notre dossier d'analyse comporte une partie sur les contraintes, une estimation des coûts et une analyse des risques du projet.
       miseEnAvant: true
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-conduire/acs/2/blocs/1/value/image.png
+      legende: 'Cahier des charges : estimation des coûts'
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-conduire/acs/2/blocs/2/value/image.png
+      legende: 'Cahier des charges : analyse des risques'
 - code: AC25-04
   titre: Définir et mettre en œuvre une démarche de suivi de projet
   description: Planifier le projet, répartir les tâches et suivre l'avancement.
@@ -42,3 +70,11 @@ acs:
       titre: ''
       texte: Dans le cadre de la SAÉ 3.A.01 (gestion des expérimentations), nous avons découpé le projet en livrables successifs (analyse, conception de la base de données, codage, tests et documentation) avec un planning par semaine, un tableau de suivi de groupe, et un document d'implication qui répartit le travail de façon équilibrée entre les trois membres de l'équipe.
       miseEnAvant: true
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-conduire/acs/3/blocs/1/value/image.png
+      legende: 'Diaporama : découpage du projet en livrables et planning'
+  - discriminant: image
+    value:
+      image: /uploads/images/but2-conduire/acs/3/blocs/2/value/image.png
+      legende: Implication de chaque membre par phase du projet
